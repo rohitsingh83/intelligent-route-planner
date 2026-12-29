@@ -1,0 +1,4 @@
+-r requirements.txt
+httpx==0.29.0
+networkx==3.7
+pytest==9.2.0

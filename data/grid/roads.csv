@@ -1,0 +1,42 @@
+u,v,lat_u,lon_u,lat_v,lon_v,distance_m,speed_kph,toll,one_way,road_class,name
+N0_0,N0_1,12.9,77.5,12.9,77.50277,300,40,0,0,residential,Row 0 Street
+N0_0,N1_0,12.9,77.5,12.9027,77.5,300,35,0,0,residential,Column 0 Street
+N0_1,N0_2,12.9,77.50277,12.9,77.50554,300,40,0,0,residential,Row 0 Street
+N0_1,N1_1,12.9,77.50277,12.9027,77.50277,300,35,0,0,residential,Column 1 Street
+N0_2,N0_3,12.9,77.50554,12.9,77.50831,300,40,0,0,residential,Row 0 Street
+N0_2,N1_2,12.9,77.50554,12.9027,77.50554,300,35,0,0,residential,Column 2 Street
+N0_3,N0_4,12.9,77.50831,12.9,77.51108,300,40,0,0,residential,Row 0 Street
+N0_3,N1_3,12.9,77.50831,12.9027,77.50831,300,35,0,0,residential,Column 3 Street
+N0_4,N1_4,12.9,77.51108,12.9027,77.51108,300,35,0,0,residential,Column 4 Street
+N1_0,N1_1,12.9027,77.5,12.9027,77.50277,300,40,0,0,residential,Row 1 Street
+N1_0,N2_0,12.9027,77.5,12.9054,77.5,300,35,0,0,residential,Column 0 Street
+N1_1,N1_2,12.9027,77.50277,12.9027,77.50554,300,40,0,0,residential,Row 1 Street
+N1_1,N2_1,12.9027,77.50277,12.9054,77.50277,300,35,0,0,residential,Column 1 Street
+N1_2,N1_3,12.9027,77.50554,12.9027,77.50831,300,40,0,0,residential,Row 1 Street
+N1_2,N2_2,12.9027,77.50554,12.9054,77.50554,300,35,0,0,residential,Column 2 Street
+N1_3,N1_4,12.9027,77.50831,12.9027,77.51108,300,40,0,0,residential,Row 1 Street
+N1_3,N2_3,12.9027,77.50831,12.9054,77.50831,300,35,0,0,residential,Column 3 Street
+N1_4,N2_4,12.9027,77.51108,12.9054,77.51108,300,35,0,0,residential,Column 4 Street
+N2_0,N2_1,12.9054,77.5,12.9054,77.50277,300,70,20,0,primary,Toll Avenue
+N2_0,N3_0,12.9054,77.5,12.9081,77.5,300,35,0,0,residential,Column 0 Street
+N2_1,N2_2,12.9054,77.50277,12.9054,77.50554,300,70,20,0,primary,Toll Avenue
+N2_1,N3_1,12.9054,77.50277,12.9081,77.50277,300,35,0,0,residential,Column 1 Street
+N2_2,N2_3,12.9054,77.50554,12.9054,77.50831,300,70,20,0,primary,Toll Avenue
+N2_2,N3_2,12.9054,77.50554,12.9081,77.50554,300,35,0,0,residential,Column 2 Street
+N2_3,N2_4,12.9054,77.50831,12.9054,77.51108,300,70,20,0,primary,Toll Avenue
+N2_3,N3_3,12.9054,77.50831,12.9081,77.50831,300,35,0,0,residential,Column 3 Street
+N2_4,N3_4,12.9054,77.51108,12.9081,77.51108,300,35,0,0,residential,Column 4 Street
+N3_0,N3_1,12.9081,77.5,12.9081,77.50277,300,40,0,0,residential,Row 3 Street
+N3_0,N4_0,12.9081,77.5,12.9108,77.5,300,35,0,0,residential,Column 0 Street
+N3_1,N3_2,12.9081,77.50277,12.9081,77.50554,300,40,0,0,residential,Row 3 Street
+N3_1,N4_1,12.9081,77.50277,12.9108,77.50277,300,35,0,0,residential,Column 1 Street
+N3_2,N3_3,12.9081,77.50554,12.9081,77.50831,300,40,0,0,residential,Row 3 Street
+N3_2,N4_2,12.9081,77.50554,12.9108,77.50554,300,35,0,0,residential,Column 2 Street
+N3_3,N3_4,12.9081,77.50831,12.9081,77.51108,300,40,0,0,residential,Row 3 Street
+N3_3,N4_3,12.9081,77.50831,12.9108,77.50831,300,35,0,0,residential,Column 3 Street
+N3_4,N4_4,12.9081,77.51108,12.9108,77.51108,300,35,0,0,residential,Column 4 Street
+N4_0,N4_1,12.9108,77.5,12.9108,77.50277,300,40,0,0,residential,Row 4 Street
+N4_1,N4_2,12.9108,77.50277,12.9108,77.50554,300,40,0,0,residential,Row 4 Street
+N4_2,N4_3,12.9108,77.50554,12.9108,77.50831,300,40,0,0,residential,Row 4 Street
+N4_3,N4_4,12.9108,77.50831,12.9108,77.51108,300,40,0,0,residential,Row 4 Street
+N0_0,N1_1,12.9,77.5,12.9027,77.50277,426.0,50,0,1,unclassified,One-way Shortcut

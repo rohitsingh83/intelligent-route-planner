@@ -1,0 +1,4 @@
+{"title": "Delhi", "center": [28.585, 77.21], "zoom": 12,
+ "zone": {"name": "Central Delhi", "lat": 28.622, "lon": 77.216, "radius_m": 2600},
+ "from": "Qutub Minar", "to": "Akshardham Temple",
+ "credit": "Roads: OpenStreetMap contributors via Overture Maps (ODbL)"}
