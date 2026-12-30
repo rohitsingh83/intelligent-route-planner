@@ -1,5 +1,7 @@
 # Marg मार्ग: an intelligent route planner for Delhi
 
+**[Try it live](https://marg-route-planner.vercel.app)** (the first visit after a quiet spell takes a few seconds to start)
+
 Plan a trip across the real road network of Delhi, change the conditions, and watch the graph algorithms that find the answer. Every algorithm is written from scratch in Python: the app uses no graph library.
 
 ![Fastest, shortest, cheapest and least-fuel routes compared](docs/screenshots/route.jpg)
